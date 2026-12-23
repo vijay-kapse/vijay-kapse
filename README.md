@@ -29,7 +29,7 @@ Preparing a model took 30 seconds every time. After the first run, my change cut
 
 **[forgot](https://github.com/vijay-kapse/forgot)** warns you before you commit if you left out a file that usually changes with the others.
 
-**[quantcost](https://github.com/vijay-kapse/EdgeLLM)** shows what you lose and gain when you shrink an AI model, measured on your own computer.
+**[quantcost](https://github.com/vijay-kapse/quantcost)** shows what you lose and gain when you shrink an AI model, measured on your own computer.
 
 **[ClickCron](https://github.com/vijay-kapse/ClickCron)** records something you do in a browser once, then repeats it on a schedule.
 
