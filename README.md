@@ -1,13 +1,71 @@
-## Vijay Kapse
-ML engineer · IIT Madras · New York · vijayskofficial@gmail.com · [LinkedIn](https://www.linkedin.com/in/vijay-kapse/)
+<img src="./nyc-ledge-clean.gif" alt="Working on a laptop on a ledge above Manhattan at night" width="100%" />
 
-At Manipal Hospitals I was the first hire on a $33 million government-funded project to detect coronary artery disease with AI. I built a team of 8 and took the project from proof of concept to production. The cardiovascular risk work was published in The Royal College of Radiologists Open, and I established the hospital's AI Center of Excellence. At Subex I then owned the data stack behind a production analytics product handling 180M+ records a day.
+# Hi, I'm Vijay.
 
-I studied computer science and data science at IIT Madras, where my research on hospital pathogens became a publication, and earned my MS at Binghamton on a full-tuition merit scholarship. I also have a first-author paper accepted at HICSS 2027 and a provisional patent in AI for biotechnology.
+### I'm an ML engineer in New York.
 
-In open source, I have merged fixes in Microsoft's ONNX Runtime and Apple's MLX, including numeric bugs in ARM64 kernels, and I published quantcost, a tool that measures what quantization really costs on real hardware.
+### Some of my code ships in **Microsoft's** ONNX Runtime and **Apple's** MLX.
 
-My fixes ship in Microsoft's **ONNX Runtime 1.31** and Apple's **MLX 0.32.4**.
+[Email](mailto:vijayskofficial@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vijay-kapse/)
+
+<br>
+
+## Three things I fixed
+
+### Microsoft
+Big numbers were turning into infinity on some ARM chips. Now they come out right. [See the fix](https://github.com/microsoft/onnxruntime/pull/33040)
+
+### Apple
+A math function gave wrong answers on whole numbers and never showed an error. Now it's correct. [See the fix](https://github.com/ml-explore/mlx/pull/4625)
+
+### Meta
+Preparing a model took 30 seconds every time. After the first run, my change cuts it to half a second. In review. [See the change](https://github.com/pytorch/executorch/pull/23323)
+
+<br>
+
+## Tools I built
+
+### 2,200+ total downloads on PyPI and npm
+
+**[forgot](https://github.com/vijay-kapse/forgot)** warns you before you commit if you left out a file that usually changes with the others.
+
+**[quantcost](https://github.com/vijay-kapse/EdgeLLM)** shows what you lose and gain when you shrink an AI model, measured on your own computer.
+
+**[ClickCron](https://github.com/vijay-kapse/ClickCron)** records something you do in a browser once, then repeats it on a schedule.
+
+<br>
+
+## Research
+
+### Predicting heart disease risk with machine learning
+First author. The Royal College of Radiologists Open, 2025. [Read it](https://doi.org/10.1016/j.rcro.2025.100264)
+
+### COMPASS: AI that helps students choose a college major
+Co-author. Accepted at the HICSS 2027 conference. I'm presenting it in Hawaii this January.
+
+### How germs survive in hospitals
+Co-author. Preprint on medRxiv, 2025. [Read it](https://doi.org/10.1101/2025.10.28.25339026)
+
+<br>
+
+## Background
+
+**Manipal Hospitals:** first hire on a $33 million, government-funded heart disease AI project. I built a team of 8 and we took it to production.
+
+**Subex:** I owned the data behind a product that handles more than 180 million records a day.
+
+**Education:** MS from Binghamton on a full-tuition merit scholarship, and computer science and data science at IIT Madras.
+
+**Patent:** one provisional patent in AI for biotechnology.
+
+**I work with:** Python, C++, TypeScript, PyTorch, ONNX Runtime, MLX and CoreML.
+
+<br>
+
+<details>
+<summary><b>Technical details of each fix</b></summary>
+
+<br>
 
 #### ONNX Runtime · Microsoft
 **1,024** wrong fp16 outputs in the ARM SVE kernels, fixed by emulating all 16 vector lengths. [#33040](https://github.com/microsoft/onnxruntime/pull/33040)<br>
@@ -23,10 +81,8 @@ My fixes ship in Microsoft's **ONNX Runtime 1.31** and Apple's **MLX 0.32.4**.
 #### Open
 **1.5–2x** faster int8 decode: ONNX Runtime re-dequantized tied lm_head weights on every token. Found with quantcost, fixed upstream, under review. [onnxruntime #33800](https://github.com/microsoft/onnxruntime/pull/33800)
 
-#### Tools
-[**forgot**](https://github.com/vijay-kapse/forgot) names a truly missing file in 70% of the commits it flags, vs 42% for a baseline. [![forgot downloads](https://img.shields.io/pepy/dt/forgot?style=flat-square&label=downloads)](https://pepy.tech/projects/forgot)<br>
-[**quantcost**](https://github.com/vijay-kapse/EdgeLLM) found int8 runs at 0.47x fp32 on Apple M4, and traced why. [![quantcost downloads](https://img.shields.io/pepy/dt/quantcost?style=flat-square&label=downloads)](https://pepy.tech/projects/quantcost)
+</details>
 
-#### Papers
-[ML risk prediction for cardiovascular disease](https://doi.org/10.1016/j.rcro.2025.100264) · RCR Open 2025 · first author<br>
-[Pathogen persistence in hospital microbiomes](https://doi.org/10.1101/2025.10.28.25339026) · medRxiv 2025
+<br>
+
+### Want to talk? [Email me.](mailto:vijayskofficial@gmail.com)
